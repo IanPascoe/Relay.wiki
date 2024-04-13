@@ -22,12 +22,16 @@ To compile and upload the programs to your AVR microcontroller, you'll need to s
 1. Download AVRDUDE:
 
 Visit the following link: [AVR-GCC Toolchain Installation Guide](https://tinusaur.com/guides/avr-gcc-toolchain/)
+
 Follow the instructions provided to download and install AVRDUDE on your system. It's recommended to use a Windows system for ease of use.
 
 2. Verify Installation:
 
 Once the installation is complete, open your command prompt.
 Type the following commands to check if you have installed the software correctly:
+
 avr-gcc -v
+
 avrdude -v
+
 avr-objcopy -V
